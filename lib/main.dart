@@ -66,15 +66,15 @@ class _CardConnectPageState extends State<CardConnectPage> {
                 children: [
                   // Circular image container for profile picture
                   Container(
-                    width: 150,
-                    height: 150,
+                    width: 100,
+                    height: 100,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
                       border: Border.all(color: Colors.black, width: 1.0),
                       color: Colors.amber,
                       image: const DecorationImage(
                         // TIP: Remove leading slash and ensure image is added in pubspec.yaml
-                        image: AssetImage("images/barbie.jpg"),
+                        image: AssetImage("assets/images/barbie.jpg"),
                         fit: BoxFit.cover, // Cover to avoid distortion
                         alignment: Alignment.topCenter, // Focus on top part
                       ),
